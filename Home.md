@@ -1,3 +1,89 @@
-Release notes
+# Release notes
+
+## 15 June 2019 - Querqy 4.4.lucene800.0
+
+Querqy 4.4.lucene800.0 is compatible with Solr/Lucene 8.0. 
+
+**If you migrate from an earlier Solr/Lucene version, you will have to re-test your search result orders and possibly have to adjust boost factors in Querqy's common rules.** 
+
+This is due to two changes in Lucene:
+
+### Change in Lucene's BM25 Similarity scoring
+
+By default, Lucene uses the BM25 similarity for scoring. As of version 8.0, Lucene now fully implements term index statistics, such as 'average field length', and uses them in BM25. That means that even if you were not using Querqy, you would have to retest you search result orders when migrating to Lucene/Solr 8. 
+
+For example, the following change can be observed for the Edismax query parser:
+
+
+```
+Indexed documents (using WhitespaceTokenizer):
+
+doc 1 { f1: "a" }
+doc 2 { f1: "a" }
+doc 3 { f2: "a" }
+doc 4 { f3: "k a" }
+doc 5 { f1: "a" }
+doc 6 { f2: "y" }
+
+query: q=a
+       qf=f1 f2 f3
+       defType=edismax
+
+Search result
+- prior to Solr 7: 
+  doc 3, doc 1, doc 2, doc 5, doc 4
+
+- from Solr 8:
+  doc 3, doc 4, doc 1, doc 2, doc 5
+  
+
+```
+
+### Negative scores not allowed in Lucene/Solr 8.0
+ 
+The Lucene/Solr developers decided to no longer allow negative scores. This has been prerequisite for implementing a speedup of queries that don't need document counts (such as result counts or facets). All out-of-the-box scorers are now guaranteed to return a positive value and using negative boosts in custom scorers has become impossible by design. 
+
+As a consequence, we had to change the implementation of UP/DOWN boosts in the Common Rules query rewriter. While the implementation prior to Solr/Lucene 8 just multiplied the positive or negative boost with the boost query score, the new implementation looks like this:
+
+```
+if (boost < 0):
+
+   score = abs(boost) * (1f - (1f - 1f/(boost query score + 1f)))
+
+else:
+
+   score = abs(boost) * (1f - (1f/(boost query score + 1f)));
+                        
+
+```
+where *boost* is the positive or negative boost factor and *boost query score* is the similarity score (default: BM25) of the boost query.
+
+For negative boosts, this will add a positive score to documents that don't match the boost query. 
+
+Given the same boost factor, the boosting effect will be weaker in the new Common Rules UP/DOWN implementation. 
+
+The new implementation guarantees the following:
+
+```
+Given rules
+  a =>
+    DOWN(factor f1): x
+    UP(factor f2 = f1): y
+   
+two documents
+  doc 1: "a x y"
+  doc 2: "a k l"
+
+and 
+  query=a
+
+then the scores of doc 1 and doc 2 will be the same: UP and DOWN equal each
+other out in doc 1, whereas for doc 2, these rules are not applicable as the
+document contains neither x nor y.
+
+```
+
+ 
+ 
 
 
