@@ -1,8 +1,15 @@
 # Release notes
+## 16 June 2019 - Querqy 4.4.lucene810.0
+
+Querqy 4.4.lucene810.0 is compatible with Solr/Lucene 8.1.0 and 8.1.1. 
+
+**If you are migrating from a Solr/Lucene version < 8.0.0, you will to re-test your search result orders. See [release note for Querqy 4.4.lucene800.0](https://github.com/renekrie/querqy/wiki#15-june-2019---querqy-44lucene8000) for details.**
+
+This Querqy version no longer includes com.jayway.jsonpath:json-path as part of the jar-with-dependency artefact as it is now provided by Solr.
 
 ## 15 June 2019 - Querqy 4.4.lucene800.0
 
-Querqy 4.4.lucene800.0 is compatible with Solr/Lucene 8.0. 
+Querqy 4.4.lucene800.0 is compatible with Solr/Lucene 8.0.0 only. 
 
 **If you migrate from an earlier Solr/Lucene version, you will have to re-test your search result orders and possibly have to adjust boost factors in Querqy's common rules.** 
 
