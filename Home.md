@@ -72,7 +72,9 @@ Given the same boost factor, the boosting effect will be weaker in the new Commo
 The new implementation guarantees the following:
 
 ```
-Given rules
+Given 
+
+rules
   a =>
     DOWN(factor f1): x
     UP(factor f2 = f1): y
