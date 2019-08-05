@@ -1,4 +1,8 @@
 # Release notes
+## 5 August 2019 - Querqy 4.4.lucene810.1 and 4.4.lucene800.1
+
+This release fixes a bug that could lead to no results for multi-term queries with 'minimum should match' set to 100%. ([#60](https://github.com/renekrie/querqy/issues/60)  
+
 ## 16 June 2019 - Querqy 4.4.lucene810.0
 
 Querqy 4.4.lucene810.0 is compatible with Solr/Lucene 8.1.0 and 8.1.1. 
