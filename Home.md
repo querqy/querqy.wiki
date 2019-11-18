@@ -1,4 +1,8 @@
 # Release notes
+## 18 November - Querqy 4.5.lucene810.1
+
+- Bugfix: adding more than one `boost` parameter causes exception. (Fixed for Solr/Lucene 8.1.0 and later, but not for 8.0.0 yet).
+
 ## 12 November - Querqy 4.5.lucene810.0
 
 - Adding a replace rewriter that allows to replace input terms ([#64](https://github.com/renekrie/querqy/issues/64)) 
