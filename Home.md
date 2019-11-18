@@ -1,4 +1,9 @@
 # Release notes
+## 12 November - Querqy 4.5.lucene810.0
+
+- Adding a replace rewriter that allows to replace input terms ([#64](https://github.com/renekrie/querqy/issues/64)) 
+- Rule selection now supports 'levels' when sorting/limiting rules.([#53](https://github.com/renekrie/querqy/issues/53)) 
+
 ## 5 August 2019 - Querqy 4.4.lucene810.1 and 4.4.lucene800.1
 
 This release fixes a bug that could lead to no results for multi-term queries with 'minimum should match' set to 100%. ([#60](https://github.com/renekrie/querqy/issues/60))  
