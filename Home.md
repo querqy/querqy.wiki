@@ -1,4 +1,9 @@
 # Release notes
+
+## 23 November - Querqy 4.5.lucene800.0
+
+Porting the changes from Querqy 4.5.lucene810.1 and 4.5.lucene810.0 (Solr 8.1) to Solr 8.0
+
 ## 18 November - Querqy 4.5.lucene810.1
 
 - Bugfix: adding more than one `boost` parameter causes exception. (Fixed for Solr/Lucene 8.1.0 and later, but not for 8.0.0 yet).
