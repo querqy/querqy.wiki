@@ -1,5 +1,9 @@
 # Release notes
 
+## 7 December - Querqy 4.5.lucene810.2 and 4.5.lucene800.1
+
+- Bugfix: Purely negative queries not boosted ([#69](https://github.com/renekrie/querqy/issues/69)) 
+
 ## 23 November - Querqy 4.5.lucene800.0
 
 Porting the changes from Querqy 4.5.lucene810.1 and 4.5.lucene810.0 (Solr 8.1) to Solr 8.0
