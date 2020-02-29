@@ -10,6 +10,8 @@ Detailed Solr version mapping:
 
 |Solr version|Querqy version    |  |
 |----|-----------|-------------|
+|7.1.0| 4.1.lucene700.0||
+|7.0.x| 4.1.lucene700.0||
 |6.6.x| 3.5.x||
 |6.5.x| 3.4.x||
 |6.4.1, 6.4.2| 3.4.x||
