@@ -1,5 +1,17 @@
 # Release notes
 
+## 27/29 February 2020 - Querqy 4.7.lucene810.0, 4.7.lucene800.0 and 4.7.lucene720.0
+
+- First release to Maven Central [https://search.maven.org/search?q=querqy](https://search.maven.org/search?q=querqy)
+- Allow configurations (rules.txt, ...) to be gzipped ([#77](https://github.com/renekrie/querqy/issues/77))
+
+## 24 February 2020 - Querqy 4.6.lucene810.0
+
+- Preparations for Maven Central repository:
+    - group ID changed to `org.querqy` ([#73](https://github.com/renekrie/querqy/issues/73)) 
+    - Removed deprecated `querqy-antlr`([#30](https://github.com/renekrie/querqy/issues/30))
+- New `FieldAwareWhiteSpaceQuerqyParser`, which can handle field names in query strings
+
 ## 7 December - Querqy 4.5.lucene810.2 and 4.5.lucene800.1
 
 - Bugfix: Purely negative queries not boosted ([#69](https://github.com/renekrie/querqy/issues/69)) 
