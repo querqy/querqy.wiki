@@ -1,5 +1,10 @@
 # Release notes
 
+## 21 April 2020 - Querqy 4.8.lucene810.0, 4.8.lucene800.0 and 4.8.lucene720.0, Querqy Core 3.6.0
+
+- Add Number Unit Rewriter (#72)
+- Add suffix matching to Replace Rewriter (#86)
+ 
 ## 27/29 February 2020 - Querqy 4.7.lucene810.0, 4.7.lucene800.0 and 4.7.lucene720.0
 
 - First release to Maven Central [https://search.maven.org/search?q=querqy](https://search.maven.org/search?q=querqy)
