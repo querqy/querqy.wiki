@@ -2,8 +2,8 @@
 
 ## 21 April 2020 - Querqy 4.8.lucene810.0, 4.8.lucene800.0 and 4.8.lucene720.0, Querqy Core 3.6.0
 
-- Add Number Unit Rewriter (#72)
-- Add suffix matching to Replace Rewriter (#86)
+- Add Number Unit Rewriter ([#72](https://github.com/renekrie/querqy/issues/72))
+- Add suffix matching to Replace Rewriter ([#86](https://github.com/renekrie/querqy/issues/86))
  
 ## 27/29 February 2020 - Querqy 4.7.lucene810.0, 4.7.lucene800.0 and 4.7.lucene720.0
 
