@@ -56,7 +56,7 @@ This is due to two changes in Lucene:
 
 ### Change in Lucene's BM25 Similarity scoring
 
-By default, Lucene uses the BM25 similarity for scoring. As of version 8.0, Lucene now fully implements term index statistics, such as 'average field length', and uses them in BM25. That means that even if you were not using Querqy, you would have to retest you search result orders when migrating to Lucene/Solr 8. 
+By default, Lucene uses the BM25 similarity for scoring. As of version 8.0, Lucene now fully implements term index statistics, such as 'average field length', and uses them in BM25. That means that even if you were not using Querqy, you would have to retest your search result orders when migrating to Lucene/Solr 8. 
 
 For example, the following change can be observed for the Edismax query parser:
 
@@ -76,7 +76,7 @@ query: q=a
        defType=edismax
 
 Search result
-- prior to Solr 7: 
+- prior to Solr 8: 
   doc 3, doc 1, doc 2, doc 5, doc 4
 
 - from Solr 8:
