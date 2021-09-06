@@ -1,3 +1,8 @@
+**The below information is outdated. Querqy versions for older Solr versions used to be distributed via Bintray, who have changed their services. As migrating packages for old Solr versions didn't seem worth the effort for us, old Querqy packages can no longer be downloaded.**
+
+**We still keep available the information below to give you an idea what Solr versions used to be covered by Querqy. If required, you should still be able to build a package from the corresponding Git tag or branch.**
+
+
 The Querqy versions listed below are *no longer maintained*.
 
 General: Querqy versions 1.x.x work with Solr 4.10.x, while Querqy versions 2.x.x require Solr 5, and Querqy versions 3.x.x map to Solr 6.
